@@ -4,80 +4,100 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gallery | Joel's Portfolio</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-        rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
   <div class="container">
     <a class="navbar-brand" href="index.html">Joel's Portfolio</a>
-    <div class="navbar-nav ms-auto flex-row gap-3">
-      <a class="nav-link" href="index.html">Home</a>
-      <a class="nav-link" href="about.html">About</a>
-      <a class="nav-link active" href="gallery.html">Gallery</a>
-      <a class="nav-link" href="contact.html">Contact</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <div class="navbar-nav ms-auto flex-row justify-content-center flex-wrap">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link active" href="gallery.html" aria-current="page">Gallery</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </div>
     </div>
   </div>
 </nav>
 
-<main class="container py-5">
-  <h1 class="text-center mb-4">My Gallery</h1>
+<main class="container py-5 py-lg-6">
+  <header class="gallery-heading text-center mb-5">
+    <span class="eyebrow mb-3">Explore my story</span>
+    <h1 class="mb-3">My Gallery</h1>
+    <p class="mb-0">A closer look at my journey, studies and work in Education with Geography and ICT.</p>
+  </header>
 
-  <section class="card p-4 mb-5">
-    <h2>My Motivation Video</h2>
-    <p>
-      In this video, I will explain why I chose to study
-      Education with Geography and ICT.
-    </p>
+  <section class="video-panel mb-5" aria-labelledby="video-heading">
+    <div class="video-copy">
+      <span class="text-primary fw-bold small text-uppercase mb-2">Featured story</span>
+      <h2 id="video-heading" class="mb-3">My Motivation</h2>
+      <p class="mb-4">
+        In this video, I explain why I chose to study Education with Geography and ICT,
+        and how I hope to inspire learners through technology.
+      </p>
+      <div class="d-flex align-items-center gap-2 text-secondary small">
+        <i class="bi bi-play-circle-fill text-primary fs-5"></i>
+        <span>Personal reflection</span>
+      </div>
+    </div>
 
-    <video class="w-100 rounded" controls>
-      <source src="videos/motivation.mp4" type="video/mp4">
-      Your browser does not support video playback.
-    </video>
-
-    <p class="text-muted mt-2">
-      My personal motivation for pursuing my degree.
-    </p>
+    <div class="video-wrap">
+      <video controls preload="metadata" aria-label="My motivation video">
+        <source src="web video.mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+    </div>
   </section>
 
   <section>
-    <h2 class="mb-4">Photo Gallery</h2>
-    <div class="row g-4">
-      <div class="col-md-4">
-        <div class="card p-3 h-100">
-          <img src="images/profile.jpeg"
-               class="img-fluid rounded"
-               alt="My profile photograph">
-          <p class="mt-3 mb-0">My Profile</p>
-        </div>
+    <div class="d-flex align-items-end justify-content-between mb-4">
+      <div>
+        <span class="eyebrow mb-2">Moments</span>
+        <h2 class="section-title mb-0">Photo Gallery</h2>
       </div>
+      <span class="text-secondary small d-none d-sm-block">3 collections</span>
+    </div>
 
-      <div class="col-md-4">
-        <div class="card p-3 h-100">
-          <img src="images/campus.jpeg"
-               class="img-fluid rounded"
-               alt="University campus">
-          <p class="mt-3 mb-0">My University Life</p>
+    <div class="photo-grid">
+      <article class="photo-card">
+        <img src="web image.jpeg" alt="My profile photograph">
+        <div class="photo-caption">
+          <span>My Profile</span>
+          <i class="bi bi-person-circle" aria-hidden="true"></i>
         </div>
-      </div>
+      </article>
 
-      <div class="col-md-4">
-        <div class="card p-3 h-100">
-          <img src="images/project.jpeg"
-               class="img-fluid rounded"
-               alt="My academic project">
-          <p class="mt-3 mb-0">My Projects</p>
+      <article class="photo-card">
+        <img src="campus.jpeg" alt="University campus">
+        <div class="photo-caption">
+          <span>My University Life</span>
+          <i class="bi bi-mortarboard-fill" aria-hidden="true"></i>
         </div>
-      </div>
+      </article>
+
+      <article class="photo-card">
+        <img src="project.jpeg" alt="My academic project">
+        <div class="photo-caption">
+          <span>My Projects</span>
+          <i class="bi bi-laptop" aria-hidden="true"></i>
+        </div>
+      </article>
     </div>
   </section>
 </main>
 
-<footer class="bg-dark text-white text-center p-3 mt-5">
-  <p>&copy; 2026 Joel's Portfolio</p>
+<footer class="bg-dark text-white text-center py-4">
+  <p class="mb-0 small">&copy; 2026 Joel's Portfolio</p>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
